@@ -24,7 +24,7 @@ I began building my enterprise IAM architecture by deploying an Identity Governa
 - Verified successful access to the midPoint administrative dashboard.
 - Established the foundation for future identity governance, access certification and entitlement management projects.
 
-![midPoint Administrative Dashboard](VirtualBox_CFG-Bank-DC01_01_01_2027_21_37_49(1).png)
+![midPoint Administrative Dashboard](VirtualBox_CFG-Bank-DC01_01_01_2027_21_37_49.png)
 
 ### **2. OrangeHRM Deployment**
 
